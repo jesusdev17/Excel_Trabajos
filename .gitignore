@@ -1,0 +1,19 @@
+# Configuraciones locales del editor (VS Code)
+.vscode/*
+!.vscode/extensions.json
+
+# Archivos del sistema operativo (Windows / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Archivos temporales o de respaldo
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs y variables de entorno locales (en caso de probar scripts)
+*.log
+.env
+.env.*
